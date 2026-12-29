@@ -192,11 +192,15 @@ public class DownloadPalinsesto {
 
                         if(listaProg.trim().length()>0){
 							
-						  // 2. Elaborazione dei dati
-							risultato.append(chName);
-							risultato.append("\n");
-							risultato.append(listaProg);
-							risultato.append("\n\n");
+						  // 2. Crea un oggetto JSON per il canale
+						    JSONObject canale = new JSONObject();
+						
+						    canale.put("chName", chName);
+						    canale.put("listaProg", listaProg);
+						
+						    // Aggiunge l'oggetto all'array JSON
+						    risultato.put(canale);
+
 							System.out.println("Canale completato: " + chName);
                           /*  ContentValues values = new ContentValues();
                             DateFormat df = new SimpleDateFormat("dd/MM/yyyy HH:mm:SS");
@@ -259,16 +263,18 @@ public class DownloadPalinsesto {
 
             Path file = Path.of("listaProgr.txt");
 
-            Files.writeString(
-                file,
-                risultato.toString(),
-                StandardCharsets.UTF_8
-            );
+Files.writeString(
+    file,
+    risultato.toString(2),
+    StandardCharsets.UTF_8
+);
 
-            System.out.println(
-                "listaProgr.txt aggiornato correttamente!"
-            );
-			System.out.flush();
+System.out.println(
+    "listaProgr.txt aggiornato correttamente! Canali salvati: "
+    + risultato.length()
+);
+
+System.out.flush();
 
         } catch (Exception e) {
 
