@@ -95,6 +95,8 @@ public class DownloadPalinsesto {
 
     public static void main(String[] args) {
 
+		URL url;
+		
         try {
 
             System.out.println("Inizio elaborazione...");
@@ -125,7 +127,7 @@ public class DownloadPalinsesto {
                         //Utility.saveImageToSD(this, bitMp, "Oggintv/", chName, "png");
 
                         // Get URL content i-esimo elemento del Json
-                        URL url = new URL(jsonUrl);
+                        url = new URL(jsonUrl);
                         URLConnection conn = url.openConnection();
 
                         // Open the stream and put it into BufferedReader
