@@ -121,6 +121,8 @@ public class DownloadPalinsesto {
                     JSONObject job = (JSONObject) mJsonArray.get(i);
                     String jsonUrl = job.getString("url");
                     String chName = job.getString("canale");
+				 	String numCh = job.getString("ch");
+                    String category = job.getString("category");
 
                     try{
 
@@ -195,6 +197,8 @@ public class DownloadPalinsesto {
 						
 						    canale.put("chName", chName);
 						    canale.put("listaProg", listaProg);
+							canale.put("ch", numCh);
+						    canale.put("category", category);
 						
 						    // Aggiunge l'oggetto all'array JSON
 						    risultato.put(canale);
