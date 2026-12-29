@@ -20,6 +20,7 @@ import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
+import java.util.Calendar;
 
 public class DownloadPalinsesto {
 
@@ -38,6 +39,40 @@ public class DownloadPalinsesto {
             percorso,
             StandardCharsets.UTF_8
         );
+    }
+	
+	 public static String nameOfDay (Date date) {
+
+        Calendar c = Calendar.getInstance();
+        c.setTime(date);
+        int dayOfWeek = c.get(Calendar.DAY_OF_WEEK);
+
+        String giorno = "";
+
+        switch (dayOfWeek) {
+            case 1:
+                giorno = "dom";
+                break;
+            case 2:
+                giorno = "lun";
+                break;
+            case 3:
+                giorno = "mar";
+                break;
+            case 4:
+                giorno = "mer";
+                break;
+            case 5:
+                giorno = "gio";
+                break;
+            case 6:
+                giorno = "ven";
+                break;
+            case 7:
+                giorno = "sab";
+                break;
+        }
+        return giorno;
     }
 	
 	public static String avantiXore(String hour, int delay) {
@@ -74,8 +109,8 @@ public class DownloadPalinsesto {
 			Long msec1Day= Long.valueOf(24 * 60 * 60 * 1000);
 			Date today = new Date();
 			Date tomorrow = new Date(today.getTime() + msec1Day);
-			String giorno = Utility.nameOfDay(today);
-			String giornoDomani = Utility.nameOfDay(tomorrow);
+			String giorno = nameOfDay(today);
+			String giornoDomani = nameOfDay(tomorrow);
 		
 			 for(int i=0; i < mJsonArray.length(); i++) {
 
