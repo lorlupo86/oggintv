@@ -100,8 +100,9 @@ public class DownloadPalinsesto {
         try {
 
             System.out.println("Inizio elaborazione...");
-			StringBuilder risultato = new StringBuilder();
-
+			//StringBuilder risultato = new StringBuilder();
+			
+			JSONArray risultato = new JSONArray();
             // 1. Lettura dei file HTML
 
             String jsonStr = leggiHTML("lista_canali.html");
