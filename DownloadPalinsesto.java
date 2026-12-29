@@ -125,7 +125,7 @@ public class DownloadPalinsesto {
                         //Utility.saveImageToSD(this, bitMp, "Oggintv/", chName, "png");
 
                         // Get URL content i-esimo elemento del Json
-                        url = new URL(jsonUrl);
+                        URL url = new URL(jsonUrl);
                         URLConnection conn = url.openConnection();
 
                         // Open the stream and put it into BufferedReader
