@@ -3,8 +3,9 @@ name: Aggiornamento palinsesto
 
 on:
   schedule:
-    # Esecuzione giornaliera alle 08:00 UTC
-    - cron: '0 8 * * *'
+    # Esecuzione giornaliera alle 08:00 e alle 20:00 italiane
+    - cron: '0 8,20 * * *'
+      timezone: Europe/Rome
 
   # Possibilità di esecuzione manuale
   workflow_dispatch:
@@ -23,22 +24,21 @@ jobs:
       - name: Scarica repository
         uses: actions/checkout@v4
 
-      # 2. Configura Java
+      # 2. Configura Java e Maven
       - name: Configura Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+          cache: maven
 
-      # 3. Compila il programma Java
-      - name: Compila DownloadPalinsesto
-        run: javac DownloadPalinsesto.java
+      # 3. Compila ed esegue il programma Java
+      # Maven scarica automaticamente JSON e Jsoup
+      - name: Compila ed esegui DownloadPalinsesto
+        run: |
+          mvn --batch-mode --no-transfer-progress clean compile exec:java -Dexec.mainClass=DownloadPalinsesto
 
-      # 4. Esegue il programma
-      - name: Esegui DownloadPalinsesto
-        run: java DownloadPalinsesto
-
-      # 5. Pubblica il file aggiornato
+      # 4. Pubblica il file aggiornato su GitHub
       - name: Pubblica aggiornamento su GitHub
         run: |
 
