@@ -128,10 +128,16 @@ public class DownloadPalinsesto {
 
                         // Get URL content i-esimo elemento del Json
                         url = new URL(jsonUrl);
-                        URLConnection conn = url.openConnection();
-
-                        // Open the stream and put it into BufferedReader
-                        BufferedReader br = new BufferedReader(new InputStreamReader(conn.getInputStream()));
+						URLConnection conn = url.openConnection();
+						
+						// Timeout connessione: 15 secondi
+						conn.setConnectTimeout(15000);
+						
+						// Timeout lettura: 30 secondi
+						conn.setReadTimeout(30000);
+						
+						BufferedReader br = new BufferedReader(new InputStreamReader(conn.getInputStream())
+						);
 
                         String inputLine;
                         String wholeHtml = "", listaProg = "";
@@ -191,7 +197,7 @@ public class DownloadPalinsesto {
 							risultato.append("\n");
 							risultato.append(listaProg);
 							risultato.append("\n\n");
-						
+							System.out.println("Canale completato: " + chName);
                           /*  ContentValues values = new ContentValues();
                             DateFormat df = new SimpleDateFormat("dd/MM/yyyy HH:mm:SS");
                             String now = df.format(today);
@@ -237,8 +243,11 @@ public class DownloadPalinsesto {
                             }*/
                         }
                     } catch (Exception e) {
-                        //Log.e(LOG_TAG, " Errore nel processare il canale " + chName + ": " + e.getMessage());
-						System.err.println("Inizio elaborazione...");
+                       
+						  System.err.println("ERRORE nel canale: " + chName);
+						    System.err.println("URL: " + jsonUrl);
+						    System.err.println("Dettaglio: " + e.getMessage());
+						    e.printStackTrace();
                     }
                 }
 		
