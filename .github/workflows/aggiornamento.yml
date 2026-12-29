@@ -3,8 +3,8 @@ name: Aggiornamento palinsesto
 
 on:
   schedule:
-    # Esecuzione giornaliera alle 08:00 e alle 20:00 italiane
-    - cron: '0 8,20 * * *'
+    # Esecuzione giornaliera alle  07:00, 12:00 and 18:00 italiane
+    - cron: '0 7,12,18 * * *'
       timezone: Europe/Rome
 
   # Possibilità di esecuzione manuale
