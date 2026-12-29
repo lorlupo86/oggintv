@@ -1,1 +1,58 @@
 
+name: Aggiornamento palinsesto
+
+on:
+  schedule:
+    # Esecuzione giornaliera alle 08:00 UTC
+    - cron: '0 8 * * *'
+
+  # Possibilità di esecuzione manuale
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # 1. Scarica repository
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      # 2. Configura Java
+      - name: Configura Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # 3. Compila il programma Java
+      - name: Compila DownloadPalinsesto
+        run: javac DownloadPalinsesto.java
+
+      # 4. Esegue il programma
+      - name: Esegui DownloadPalinsesto
+        run: java DownloadPalinsesto
+
+      # 5. Pubblica il file aggiornato
+      - name: Pubblica aggiornamento su GitHub
+        run: |
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add listaProgr.txt
+
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da pubblicare"
+            exit 0
+          fi
+
+          git commit -m "Aggiornamento automatico palinsesto"
+
+          git push
