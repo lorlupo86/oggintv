@@ -31,7 +31,7 @@ public class DownloadPalinsesto {
 
             // 1. Lettura dei file HTML
 
-            String canali =
+            String config =
                 leggiHTML("config.html");
 
           /* String programmi =
@@ -49,7 +49,7 @@ public class DownloadPalinsesto {
             StringBuilder risultato = new StringBuilder();
 			risultato.append("prova cronjob - lettura file config.html");
 			risultato.append("\n");
-			risultato.append(canali);
+			risultato.append(config);
          
            /* risultato.append(programmi);
             risultato.append("\n");
