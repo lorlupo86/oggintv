@@ -259,6 +259,7 @@ public class DownloadPalinsesto {
             System.out.println(
                 "listaProgr.txt aggiornato correttamente!"
             );
+			System.out.flush();
 
         } catch (Exception e) {
 
