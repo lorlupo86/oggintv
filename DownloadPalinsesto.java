@@ -124,9 +124,6 @@ public class DownloadPalinsesto {
 
                     try{
 
-                        //Bitmap bitMp = Utility.getBitmapFromURL(Utility.urlCHImgFolder + chName + ".png");
-                        //Utility.saveImageToSD(this, bitMp, "Oggintv/", chName, "png");
-
                         // Get URL content i-esimo elemento del Json
                         url = new URL(jsonUrl);
 						URLConnection conn = url.openConnection();
@@ -203,49 +200,7 @@ public class DownloadPalinsesto {
 						    risultato.put(canale);
 
 							System.out.println("Canale completato: " + chName);
-                          /*  ContentValues values = new ContentValues();
-                            DateFormat df = new SimpleDateFormat("dd/MM/yyyy HH:mm:SS");
-                            String now = df.format(today);
-                            values.put(Contract.Palinsesto.COLUMN_CANALE_TV, chName);
-                            values.put(Contract.Palinsesto.COLUMN_PROGRAMMAZIONE, listaProg);
-
-                            if (lstUpd == null) {
-                                Uri uri = getContentResolver().insert(urlPalinsestoTable, values);
-                                if (uri != null) {
-                                    Log.d(LOG_TAG, "INSERT in " + Contract.Palinsesto.TABLE_NAME + ": "
-                                            + Contract.Palinsesto.COLUMN_CANALE_TV + ":" + chName + ", " + Contract.Palinsesto.COLUMN_PROGRAMMAZIONE + ":" + listaProg);
-                                } else {
-                                    Log.e(LOG_TAG, " NO INSERT in " + Contract.Palinsesto.TABLE_NAME + " con " + Contract.Palinsesto.COLUMN_CANALE_TV + ":" + chName);
-                                }
-                            } else {
-                                Cursor c = getContentResolver().query(urlPalinsestoTable, null, chName, null, null);
-                                boolean hasRow = false;
-                                if (c != null) {
-                                    try {
-                                        if (c.moveToFirst()) {
-                                            hasRow = true;
-                                        }
-                                    } finally {
-                                        c.close();
-                                    }
-                                }
-                                if (hasRow) {
-                                    Integer rowNum = getContentResolver().update(urlPalinsestoTable, values, null, new String[]{chName});
-                                    if (rowNum > 0)
-                                        Log.d(LOG_TAG, "UPDATE in " + Contract.Palinsesto.TABLE_NAME + ": "
-                                                + Contract.Palinsesto.COLUMN_CANALE_TV + ":" + chName + ", " + Contract.Palinsesto.COLUMN_PROGRAMMAZIONE + ":" + listaProg);
-                                    else
-                                        Log.e(LOG_TAG, " NO UPDATE in " + Contract.Palinsesto.TABLE_NAME + " con " + Contract.Palinsesto.COLUMN_CANALE_TV + ":" + chName);
-                                } else {
-                                    Uri uri = getContentResolver().insert(urlPalinsestoTable, values);
-                                    if (uri != null) {
-                                        Log.d(LOG_TAG, "INSERT in " + Contract.Palinsesto.TABLE_NAME + ": "
-                                                + Contract.Palinsesto.COLUMN_CANALE_TV + ":" + chName + ", " + Contract.Palinsesto.COLUMN_PROGRAMMAZIONE + ":" + listaProg);
-                                    } else {
-                                        Log.e(LOG_TAG, " NO INSERT in " + Contract.Palinsesto.TABLE_NAME + " con " + Contract.Palinsesto.COLUMN_CANALE_TV + ":" + chName);
-                                    }
-                                }
-                            }*/
+                          
                         }
                     } catch (Exception e) {
                        
@@ -264,29 +219,29 @@ public class DownloadPalinsesto {
 
             Path file = Path.of("listaProgr.txt");
 
-Files.writeString(
-    file,
-    risultato.toString(2),
-    StandardCharsets.UTF_8
-);
-
-System.out.println(
-    "listaProgr.txt aggiornato correttamente! Canali salvati: "
-    + risultato.length()
-);
-
-System.out.flush();
-
-        } catch (Exception e) {
-
-            System.err.println(
-                "Errore durante l'elaborazione: "
-                + e.getMessage()
-            );
-
-            e.printStackTrace();
-
-            System.exit(1);
-        }
-    }
+			Files.writeString(
+			    file,
+			    risultato.toString(2),
+			    StandardCharsets.UTF_8
+			);
+			
+			System.out.println(
+			    "listaProgr.txt aggiornato correttamente! Canali salvati: "
+			    + risultato.length()
+			);
+			
+			System.out.flush();
+			
+			        } catch (Exception e) {
+			
+			            System.err.println(
+			                "Errore durante l'elaborazione: "
+			                + e.getMessage()
+			            );
+			
+			            e.printStackTrace();
+			
+			            System.exit(1);
+			        }
+			    }
 }
