@@ -108,6 +108,12 @@
     "chName": "realtime"
   },
   {
+    "ch": "33",
+    "listaProg": "06:00 - Spie al ristorante - Stagione 7 Episodio 8 - Ciclo... vizioso! 06:20 - Spie al ristorante - Stagione 3 Episodio 10 - Magie sul menù 06:40 - La cucina delle monache - Stagione 3 Episodio 9 07:05 - La cucina delle monache - Stagione 3 Episodio 4 07:30 - La cucina delle monache - Stagione 6 Episodio 9 08:00 - La cucina delle monache - Stagione 3 Episodio 1 08:30 - La cucina delle monache - Stagione 5 Episodio 1 09:00 - La cucina delle monache - Stagione 4 Episodio 3 09:30 - La cucina delle monache - Stagione 5 Episodio 7 10:00 - La cucina delle monache - Stagione 7 Episodio 8 10:35 - La cucina delle monache - Stagione 7 Episodio 10 11:10 - La cucina delle monache - Stagione 7 Episodio 9 11:40 - La cucina delle monache - Stagione 7 Episodio 7 12:20 - Fatto in casa per voi - Stagione 8 Episodio 6 - Colazione a letto 12:50 - Fatto in casa per voi - Stagione 7 Episodio 19 - Disastro perfetto 13:30 - Fatto in casa per voi - Stagione 10 Episodio 21 - Mamma mia, che fame! 13:55 - Fatto in casa per voi - Stagione 3 Episodio 1 14:25 - Fatto in casa per voi - Stagione 9 Episodio 4 15:05 - Fatto in casa per voi - Stagione 6 Episodio 1 15:40 - Giusina in cucina - Sicilia, acqua e farina - Stagione 8 Episodio 1 16:20 - Giusina in cucina - Sicilia, acqua e farina - Stagione 8 Episodio 2 17:05 - Giusina in cucina - Sicilia, acqua e farina - Stagione 8 Episodio 3 17:55 - La cucina di Angelica - È na felicità - Stagione 2 Episodio 7 18:30 - La cucina di Angelica - È na felicità - Stagione 1 Episodio 2 19:05 - La cucina di Angelica - È na felicità - Stagione 2 Episodio 8 19:45 - La cucina di Angelica - È na felicità - Stagione 1 Episodio 6 20:25 - La cucina di Angelica - È na felicità - Stagione 2 Episodio 4 21:05 - La cucina di Angelica - È na felicità - Stagione 1 Episodio 4 21:30 - Cake Star - Pasticcerie in sfida - Stagione 1 Episodio 3 - Bari 22:40 - Cake Star - Pasticcerie in sfida - Stagione 5 Episodio 9 - Bordighera 23:55 - Cake Star - Pasticcerie in sfida - Stagione 3 Episodio 5 - Livorno 01:00 - Spie al ristorante - Stagione 5 Episodio 12 - Il coperto 01:25 - Spie al ristorante - Stagione 11 Episodio 13 - Frittata rigirata 01:50 - Spie al ristorante - Stagione 6 Episodio 4 - Donazioni benefiche 02:15 - Spie al ristorante - Stagione 4 Episodio 13 - Il terzo incomodo 02:40 - Spie al ristorante - Stagione 10 Episodio 1 - Problemi 03:05 - Spie al ristorante - Stagione 5 Episodio 8 - Divari invalicabili 03:30 - Spie al ristorante - Stagione 9 Episodio 3 - Capi cattivi 03:50 - Spie al ristorante - Stagione 2 Episodio 9 - La volpe e l'uva 04:15 - Spie al ristorante - Stagione 5 Episodio 9 - La mascotte combinaguai 04:35 - Spie al ristorante - Stagione 6 Episodio 6 - Legami familiari 04:55 - Spie al ristorante - Stagione 10 Episodio 10 - Inchiostro rosso 05:20 - Spie al ristorante - Stagione 11 Episodio 2 - Dalla Russia senza amore 05:40 - Spie al ristorante - Stagione 7 Episodio 10 - Raggiri d'epoca",
+    "category": "doc",
+    "chName": "food"
+  },
+  {
     "ch": "34",
     "listaProg": "06:59 - Satiricosissimo 08:35 - Il bianco, il giallo, il nero 10:36 - Ho vinto la lotteria di Capodanno 12:18 - Una famiglia perfetta 14:27 - Cane e gatto 16:18 - A Capodanno tutti da me 17:43 - Il peggior Natale della mia vita 19:21 - Indovina chi viene a Natale? 21:15 - The christmas show 23:13 - Selvaggi 00:47 - Mia moglie e' una bestia 02:34 - Satiricosissimo 04:03 - Il bianco, il giallo, il nero 05:49 - Delitti e profumi",
     "category": "doc",
@@ -184,6 +190,12 @@
     "listaProg": "06:00 - Si Live 24 06:30 - Si Live 24 07:00 - Aspettando il week end 08:00 - Otto In Punto (diretta) 08:30 - Otto In Punto 09:00 - Play weekend (diretta) 11:00 - Campionato Primavera Juventus-Bologna (diretta) 13:00 - Campionato Primavera Milan-Como (diretta) 15:00 - Campionato Primavera Albinoleffe-Inter (diretta) 17:00 - SoloCalcio (diretta) 18:00 - Live match Serie A (diretta) 20:00 - Si Live 24 20:30 - Live match Serie A (diretta) 23:00 - Calcio Weekend Live (diretta)",
     "category": "sport",
     "chName": "sportitalia"
+  },
+  {
+    "ch": "62",
+    "listaProg": "06:00 - Il Massimo In Cucina 06:30 - Andata E Ritorno 07:00 - Laboratorio Salute 08:00 - Shopping Insieme 08:30 - Pillole Di Sapori 09:00 - Shopping Insieme 09:30 - Film 11:30 - Shopping Insieme 12:00 - L'Argonauta 12:30 - Ogni Erba Che Guarda In Su Ha La Sua Virtù 13:00 - Shopping Insieme 13:30 - Laboratorio Salute 14:30 - Shopping Insieme 15:00 - Film 17:00 - Shopping Insieme 17:30 - Lo Spirito Degli Alberi 18:00 - Pillole Di Sapori 18:30 - L'Argonauta 19:00 - Il Massimo In Cucina 19:30 - Andata E Ritorno 20:00 - Ogni Erba Che Guarda In Su Ha La Sua Virtù 20:30 - Laboratorio Salute 21:30 - Medicina Amica 23:30 - Lo Spirito Degli Alberi",
+    "category": "doc",
+    "chName": "donnatv"
   },
   {
     "ch": "311",
